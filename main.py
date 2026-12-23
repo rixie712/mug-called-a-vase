@@ -1,7 +1,7 @@
 import os
 
 # An empty mug at 3 PM has one fear worse than being empty:
-# the water cooler has started calling it a vase.
+# the water cooler has started calling it a vase, and names stick.
 LINE = "3 PM. The water cooler just called me a vase. Refill me before it sticks."
 
 os.makedirs("/output", exist_ok=True)
